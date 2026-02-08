@@ -1,0 +1,14 @@
+# Ignore artifacts:
+dist
+build
+coverage
+
+# Ignore all generated files
+node_modules
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Ignore compiled output
+*.min.js
+*.min.css
